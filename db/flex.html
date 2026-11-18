@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arranging DIVS</title>
+    <style>
+      .main-1{
+        border: 1px solid #dc143c;
+        padding: 10px;
+        display: flex;
+        justify-content:space-between;
+        display: none;
+      }
+.smaller{
+  border: 1px solid #5f9ea0;
+  height: 100px;
+  width: 45%;
+}
+.x{
+  width: 60%;
+}
+.y{
+  width: 30%;
+}
+.container{
+  display: flex;
+  justify-content: space-between;
+}
+
+.s{
+  width: 23%;
+  border-bottom: 1px solid #6495ed;
+}
+    </style>
+</head>
+<body>
+  
+  <div class="main-1">
+    <div class="smaller x">A</div>
+    <div class="smaller y">B</div>
+  </div>
+
+  <div class="container">
+    <div class="s">
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut at repellat expedita doloribus dolorem recusandae consequuntur architecto delectus deleniti voluptatem unde, dignissimos enim maiores facere in magnam commodi ratione eveniet.</p>
+    </div>
+    <div class="s">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam tempora ducimus distinctio placeat autem quam ad vel commodi magni ut omnis est exercitationem laboriosam, fugiat qui? Ut officiis explicabo repellendus.</p>
+    </div>
+    <div class="s">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta libero vel quo, repellendus velit nihil, reiciendis id aliquid repudiandae nobis a molestias ipsa laboriosam suscipit similique porro quasi et asperiores.</p>
+    </div>
+    <div class="s">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam accusamus similique, dolorem delectus asperiores pariatur? Consequuntur molestiae, voluptate vitae, voluptatem quidem perspiciatis, dolor numquam nemo exercitationem non explicabo a corporis.</p>
+    </div>
+  </div>
+  
+  <!-- .container>.s*4>p>lorem-->
+</body>
+</html>
